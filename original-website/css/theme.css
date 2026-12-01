@@ -1,0 +1,43 @@
+/* @group Structure */
+
+body	{
+	background: #000 url(../images/body_bg.gif);
+	background-repeat: repeat;
+}
+
+#container {background: url(../images/content_bg.gif) repeat-y; }html>body #container{background: url(../images/content_bg.png) repeat-y; *background: url(../images/content_bg.png) repeat-y; }
+
+#header_logo {
+	background: url(../images/logo.gif) no-repeat top;
+}html>body #header_logo{background: url(../images/logo.png) no-repeat top;*background: url(../images/logo.png) no-repeat top;}
+
+#footer	{
+	background: url(../images/footer_bg.gif) no-repeat top;
+	height:139px;
+	padding-top: 20px;
+	padding-right: 0px;
+	padding-bottom: 0px;
+	padding-left: 0px;
+}html>body #footer{background: url(../images/footer_bg.png) no-repeat top;*background: url(../images/footer_bg.png) no-repeat top;}
+
+#footer_logo {
+	display:  none;
+}
+
+/* @end */
+
+/* @group Page Parts */
+
+
+/* @end */
+
+/* @group Hidden Items */
+
+#header_logo_banner {
+	display: none;
+}
+#header_full_banner {
+	display: none;
+}
+
+/* @end */
